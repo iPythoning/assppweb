@@ -87,3 +87,7 @@ For friends who helped with testing and feedback:
 
 - [@lbr77](https://github.com/lbr77)
 - [@akinazuki](https://github.com/akinazuki)
+
+## Support
+
+[![Buy me a coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=dayongfan&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff)](https://buymeacoffee.com/dayongfan)
